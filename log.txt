@@ -1,0 +1,6 @@
+[2025-10-06 23:27:48] - Inicio del programa
+[2025-10-06 23:27:48] - Ejecutando tarea...
+[2025-10-06 23:27:53] - Tarea completada
+[2025-10-06 23:28:34] - Inicio del programa
+[2025-10-06 23:28:34] - Ejecutando tarea...
+[2025-10-06 23:28:39] - Tarea completada
